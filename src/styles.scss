@@ -1,1 +1,14 @@
 /* You can add global styles to this file, and also import other style files */
+
+html, body { height: 100vh; width: 100vw;}
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+
+app-root{
+  width: 100vw;
+  height: 100vh;
+}
+
+// This is for reducing touch bounday to avoid bottom scroll
+.mat-mdc-icon-button .mat-mdc-button-touch-target {
+  width: 40px !important;
+}
