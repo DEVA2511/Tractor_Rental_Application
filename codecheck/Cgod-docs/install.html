@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Installation - Cgod CSS Documentation</title>
+    
+    <!-- Same head content as index.html -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/cgod-css@latest/dist/cgod.min.css">
+    <link rel="stylesheet" href="./css/cgod-doc.css">
+    <link rel="stylesheet" href="css/prism.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Same navigation as index.html -->
+    
+    <div class="doc-layout">
+        <!-- Same sidebar as index.html -->
+        
+        <main class="doc-content" id="main-content">
+            <div class="doc-header">
+                <div class="container">
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb">
+                            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                            <li class="breadcrumb-item"><a href="#">Documentation</a></li>
+                            <li class="breadcrumb-item active" aria-current="page">Installation</li>
+                        </ol>
+                    </nav>
+                    <h1 class="doc-title">Getting Started</h1>
+                    <p class="doc-description">
+                        Get started with Cgod CSS in your project. Choose your preferred installation method.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="doc-body">
+                <div class="container">
+                    <!-- Prerequisites -->
+                    <section class="doc-section" id="prerequisites">
+                        <h2 class="section-title">Prerequisites</h2>
+                        <p class="section-description">
+                            Before installing Cgod CSS, make sure you have:
+                        </p>
+                        <div class="prerequisites-list">
+                            <div class="prerequisite-item">
+                                <div class="prerequisite-icon">
+                                    <i class="fas fa-code"></i>
+                                </div>
+                                <div class="prerequisite-content">
+                                    <h3>Basic HTML Knowledge</h3>
+                                    <p>Understanding of HTML structure and classes</p>
+                                </div>
+                            </div>
+                            <div class="prerequisite-item">
+                                <div class="prerequisite-icon">
+                                    <i class="fas fa-file-code"></i>
+                                </div>
+                                <div class="prerequisite-content">
+                                    <h3>Text Editor</h3>
+                                    <p>VS Code, Sublime Text, or any code editor</p>
+                                </div>
+                            </div>
+                            <div class="prerequisite-item">
+                                <div class="prerequisite-icon">
+                                    <i class="fas fa-globe"></i>
+                                </div>
+                                <div class="prerequisite-content">
+                                    <h3>Modern Browser</h3>
+                                    <p>Chrome, Firefox, Safari, or Edge</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    
+                    <!-- Installation Methods -->
+                    <section class="doc-section" id="installation">
+                        <h2 class="section-title">Installation Methods</h2>
+                        <p class="section-description">
+                            Choose the installation method that best fits your project:
+                        </p>
+                        
+                        <div class="installation-methods">
+                            <!-- CDN Method -->
+                            <div class="method-card">
+                                <div class="method-header">
+                                    <div class="method-icon">
+                                        <i class="fas fa-cloud"></i>
+                                    </div>
+                                    <h3>CDN (Recommended)</h3>
+                                    <span class="method-badge badge-success">Easiest</span>
+                                </div>
+                                <div class="method-body">
+                                    <p>Perfect for quick prototypes, CodePen, or simple websites.</p>
+                                    <div class="code-block">
+                                        <div class="code-header">
+                                            <span>HTML</span>
+                                            <button class="copy-button">
+                                                <i class="far fa-copy"></i> Copy
+                                            </button>
+                                        </div>
+                                        <pre><code class="language-html">&lt;!-- Production --&gt;
+&lt;link rel="stylesheet" 
+      href="https://cdn.jsdelivr.net/npm/cgod-css@latest/dist/cgod.min.css"&gt;
+
+&lt;!-- Development --&gt;
+&lt;link rel="stylesheet" 
+      href="https://cdn.jsdelivr.net/npm/cgod-css@latest/dist/cgod.css"&gt;</code></pre>
+                                    </div>
+                                    <div class="method-actions">
+                                        <a href="#cdn-example" class="btn btn-sm btn-outline-primary">
+                                            <i class="fas fa-eye mr-1"></i> View Example
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- npm Method -->
+                            <div class="method-card">
+                                <div class="method-header">
+                                    <div class="method-icon">
+                                        <i class="fab fa-npm"></i>
+                                    </div>
+                                    <h3>npm / yarn</h3>
+                                    <span class="method-badge badge-primary">Recommended</span>
+                                </div>
+                                <div class="method-body">
+                                    <p>Best for projects using build tools like Webpack, Vite, or Parcel.</p>
+                                    <div class="code-block">
+                                        <div class="code-header">
+                                            <span>Terminal</span>
+                                            <button class="copy-button">
+                                                <i class="far fa-copy"></i> Copy
+                                            </button>
+                                        </div>
+                                        <pre><code class="language-bash"># Using npm
+npm install cgod-css
+
+# Using yarn
+yarn add cgod-css
+
+# Using pnpm
+pnpm add cgod-css</code></pre>
+                                    </div>
+                                    <div class="code-block mt-3">
+                                        <div class="code-header">
+                                            <span>JavaScript/ES Module</span>
+                                            <button class="copy-button">
+                                                <i class="far fa-copy"></i> Copy
+                                            </button>
+                                        </div>
+                                        <pre><code class="language-javascript">import 'cgod-css/dist/cgod.css';
+// or for minified version
+import 'cgod-css/dist/cgod.min.css';</code></pre>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Download Method -->
+                            <div class="method-card">
+                                <div class="method-header">
+                                    <div class="method-icon">
+                                        <i class="fas fa-download"></i>
+                                    </div>
+                                    <h3>Download</h3>
+                                    <span class="method-badge badge-secondary">Offline</span>
+                                </div>
+                                <div class="method-body">
+                                    <p>Download and host the CSS files yourself.</p>
+                                    <div class="code-block">
+                                        <div class="code-header">
+                                            <span>Download Links</span>
+                                        </div>
+                                        <div class="download-links">
+                                            <a href="#" class="download-link">
+                                                <i class="fas fa-file-code"></i>
+                                                cgod.css (Development)
+                                            </a>
+                                            <a href="#" class="download-link">
+                                                <i class="fas fa-file-archive"></i>
+                                                cgod.min.css (Production)
+                                            </a>
+                                            <a href="#" class="download-link">
+                                                <i class="fas fa-file-zipper"></i>
+                                                Source Files (ZIP)
+                                            </a>
+                                        </div>
+                                    </div>
+                                    <div class="method-actions">
+                                        <button class="btn btn-sm btn-primary">
+                                            <i class="fas fa-download mr-1"></i> Download All
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    
+                    <!-- Quick Start -->
+                    <section class="doc-section" id="quickstart">
+                        <h2 class="section-title">Quick Start</h2>
+                        <p class="section-description">
+                            Create your first page with Cgod CSS in under 5 minutes.
+                        </p>
+                        
+                        <div class="quickstart-steps">
+                            <!-- Step 1 -->
+                            <div class="step-card">
+                                <div class="step-number">1</div>
+                                <div class="step-content">
+                                    <h3>Create HTML File</h3>
+                                    <p>Create a new <code>index.html</code> file in your project directory.</p>
+                                    <div class="code-block">
+                                        <div class="code-header">
+                                            <span>Terminal</span>
+                                        </div>
+                                        <pre><code class="language-bash">mkdir my-project
+cd my-project
+touch index.html</code></pre>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Step 2 -->
+                            <div class="step-card">
+                                <div class="step-number">2</div>
+                                <div class="step-content">
+                                    <h3>Add Cgod CSS</h3>
+                                    <p>Include Cgod CSS using the CDN link in the <code>&lt;head&gt;</code> section.</p>
+                                    <div class="code-block">
+                                        <div class="code-header">
+                                            <span>HTML</span>
+                                            <button class="copy-button">
+                                                <i class="far fa-copy"></i> Copy
+                                            </button>
+                                        </div>
+                                        <pre><code class="language-html">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;My First Cgod Page&lt;/title&gt;
+    &lt;!-- Add Cgod CSS --&gt;
+    &lt;link rel="stylesheet" 
+          href="https://cdn.jsdelivr.net/npm/cgod-css@latest/dist/cgod.min.css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;!-- Your content here --&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Step 3 -->
+                            <div class="step-card">
+                                <div class="step-number">3</div>
+                                <div class="step-content">
+                                    <h3>Add Content with Cgod Classes</h3>
+                                    <p>Use Cgod CSS utility classes to style your content.</p>
+                                    <div class="code-block">
+                                        <div class="code-header">
+                                            <span>HTML</span>
+                                            <button class="copy-button">
+                                                <i class="far fa-copy"></i> Copy
+                                            </button>
+                                        </div>
+                                        <pre><code class="language-html">&lt;body class="bg-gray-50"&gt;
+    &lt;div class="container mx-auto py-12"&gt;
+        &lt;h1 class="text-4xl font-bold text-primary mb-4"&gt;
+            Hello, Cgod CSS!
+        &lt;/h1&gt;
+        &lt;p class="text-lg text-gray-600 mb-8"&gt;
+            You've successfully installed Cgod CSS. 
+            Start building amazing interfaces!
+        &lt;/p&gt;
+        &lt;div class="flex gap-4"&gt;
+            &lt;button class="btn btn-primary"&gt;
+                Get Started
+            &lt;/button&gt;
+            &lt;button class="btn btn-outline-primary"&gt;
+                Learn More
+            &lt;/button&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/body&gt;</code></pre>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Step 4 -->
+                            <div class="step-card">
+                                <div class="step-number">4</div>
+                                <div class="step-content">
+                                    <h3>Open in Browser</h3>
+                                    <p>Open your HTML file in a browser to see Cgod CSS in action.</p>
+                                    <div class="code-block">
+                                        <div class="code-header">
+                                            <span>Terminal</span>
+                                        </div>
+                                        <pre><code class="language-bash"># On macOS
+open index.html
+
+# On Windows
+start index.html
+
+# On Linux
+xdg-open index.html</code></pre>
+                                    </div>
+                                    <div class="alert alert-success mt-4">
+                                        <i class="fas fa-check-circle"></i>
+                                        <strong>Success!</strong> You've created your first page with Cgod CSS.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    
+                    <!-- Framework Integration -->
+                    <section class="doc-section" id="frameworks">
+                        <h2 class="section-title">Framework Integration</h2>
+                        <p class="section-description">
+                            Cgod CSS works seamlessly with popular JavaScript frameworks.
+                        </p>
+                        
+                        <div class="framework-tabs">
+                            <div class="tab-buttons">
+                                <button class="tab-button active" data-tab="react">React</button>
+                                <button class="tab-button" data-tab="vue">Vue.js</button>
+                                <button class="tab-button" data-tab="angular">Angular</button>
+                                <button class="tab-button" data-tab="next">Next.js</button>
+                                <button class="tab-button" data-tab="vite">Vite</button>
+                            </div>
+                            
+                            <div class="tab-content">
+                                <!-- React -->
+                                <div class="tab-pane active" id="react">
+                                    <div class="framework-guide">
+                                        <h3>React + Cgod CSS</h3>
+                                        <p>Install Cgod CSS in your React project:</p>
+                                        
+                                        <div class="code-block">
+                                            <div class="code-header">
+                                                <span>Terminal</span>
+                                                <button class="copy-button">
+                                                    <i class="far fa-copy"></i> Copy
+                                                </button>
+                                            </div>
+                                            <pre><code class="language-bash"># Create React app
+npx create-react-app my-app
+cd my-app
+
+# Install Cgod CSS
+npm install cgod-css</code></pre>
+                                        </div>
+                                        
+                                        <div class="code-block mt-4">
+                                            <div class="code-header">
+                                                <span>src/index.js</span>
+                                                <button class="copy-button">
+                                                    <i class="far fa-copy"></i> Copy
+                                                </button>
+                                            </div>
+                                            <pre><code class="language-javascript">import React from 'react';
+import ReactDOM from 'react-dom/client';
+import 'cgod-css/dist/cgod.min.css'; // Import Cgod CSS
+import './index.css';
+import App from './App';
+
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(
+  &lt;React.StrictMode&gt;
+    &lt;App /&gt;
+  &lt;/React.StrictMode&gt;
+);</code></pre>
+                                        </div>
+                                        
+                                        <div class="code-block mt-4">
+                                            <div class="code-header">
+                                                <span>src/App.js</span>
+                                                <button class="copy-button">
+                                                    <i class="far fa-copy"></i> Copy
+                                                </button>
+                                            </div>
+<pre><code class="language-jsx">function App() {
+  return (
+    &lt;div className="container mx-auto p-6"&gt;
+      &lt;h1 className="text-3xl font-bold text-primary mb-4"&gt;
+        React + Cgod CSS
+      &lt;/h1&gt;
+      &lt;button className="btn btn-primary"&gt;
+        Click Me
+      &lt;/button&gt;
+    &lt;/div&gt;
+  );
+}
+
+export default App;</code></pre>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Vue.js -->
+                                <div class="tab-pane" id="vue">
+                                    <!-- Similar structure for Vue.js -->
+                                </div>
+                                
+                                <!-- More framework examples -->
+                            </div>
+                        </div>
+                    </section>
+                    
+                    <!-- Next Steps -->
+                    <section class="doc-section" id="next-steps">
+                        <h2 class="section-title">What's Next?</h2>
+                        <p class="section-description">
+                            Now that you've installed Cgod CSS, here are some next steps:
+                        </p>
+                        
+                        <div class="next-steps-grid">
+                            <a href="components/buttons.html" class="next-step-card">
+                                <div class="next-step-icon">
+                                    <i class="fas fa-hand-pointer"></i>
+                                </div>
+                                <h3>Learn Components</h3>
+                                <p>Explore pre-built components like buttons, cards, and forms.</p>
+                                <span class="next-step-link">
+                                    Get Started <i class="fas fa-arrow-right"></i>
+                                </span>
+                            </a>
+                            
+                            <a href="utilities/spacing.html" class="next-step-card">
+                                <div class="next-step-icon">
+                                    <i class="fas fa-arrows-alt"></i>
+                                </div>
+                                <h3>Master Utilities</h3>
+                                <p>Learn how to use spacing, colors, layout, and typography utilities.</p>
+                                <span class="next-step-link">
+                                    Learn More <i class="fas fa-arrow-right"></i>
+                                </span>
+                            </a>
+                            
+                            <a href="examples/landing.html" class="next-step-card">
+                                <div class="next-step-icon">
+                                    <i class="fas fa-laptop-code"></i>
+                                </div>
+                                <h3>View Examples</h3>
+                                <p>See complete examples of landing pages, dashboards, and more.</p>
+                                <span class="next-step-link">
+                                    View Examples <i class="fas fa-arrow-right"></i>
+                                </span>
+                            </a>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <!-- Footer (same as index.html) -->
+    
+    <script src="js/prism.js"></script>
+    <script src="js/docs.js"></script>
+    <script>
+        // Tab switching for framework integration
+        document.querySelectorAll('.tab-button').forEach(button => {
+            button.addEventListener('click', () => {
+                const tabId = button.getAttribute('data-tab');
+                
+                // Remove active class from all buttons and panes
+                document.querySelectorAll('.tab-button').forEach(btn => 
+                    btn.classList.remove('active'));
+                document.querySelectorAll('.tab-pane').forEach(pane => 
+                    pane.classList.remove('active'));
+                
+                // Add active class to clicked button and corresponding pane
+                button.classList.add('active');
+                document.getElementById(tabId).classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>

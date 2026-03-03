@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cgod CSS - Modern CSS Framework</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #4f46e5;
+            --secondary-color: #7c3aed;
+            --text-color: #333;
+            --bg-color: #fff;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--text-color);
+            background: var(--bg-color);
+        }
+        
+        .hero {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: white;
+            padding: 4rem 1rem;
+            text-align: center;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            background: white;
+            color: var(--primary-color);
+            border-radius: 0.5rem;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.2s;
+        }
+        
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+        
+        .features {
+            padding: 4rem 1rem;
+        }
+        
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .feature-card {
+            padding: 2rem;
+            border-radius: 1rem;
+            background: #f8f9fa;
+            transition: transform 0.2s;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-4px);
+        }
+        
+        .feature-icon {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+        
+        footer {
+            background: #1a1a1a;
+            color: white;
+            padding: 3rem 1rem;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header class="hero">
+        <div class="container">
+            <h1 style="font-size: 3rem; font-weight: 800; margin-bottom: 1rem;">Cgod CSS</h1>
+            <p style="font-size: 1.5rem; margin-bottom: 2rem; opacity: 0.9;">
+                A modern utility-first CSS framework for rapid UI development
+            </p>
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                <a href="#get-started" class="btn">Get Started</a>
+                <a href="#features" class="btn" style="background: transparent; border: 2px solid white;">View Features</a>
+            </div>
+        </div>
+    </header>
+    
+    <section id="features" class="features">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 1rem;">Why Choose Cgod CSS?</h2>
+            <p style="text-align: center; font-size: 1.25rem; color: #666; max-width: 800px; margin: 0 auto;">
+                Build beautiful, responsive websites faster with our comprehensive set of utilities and components.
+            </p>
+            
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3 style="margin-top: 0;">Fast & Lightweight</h3>
+                    <p>Minified and gzipped under 10KB. Loads instantly and performs beautifully on all devices.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 style="margin-top: 0;">Fully Responsive</h3>
+                    <p>Mobile-first responsive design system that works seamlessly across all screen sizes.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3 style="margin-top: 0;">Easy Customization</h3>
+                    <p>Extensive theming through CSS custom properties. Customize colors, spacing, and more.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="get-started" style="padding: 4rem 1rem; background: #f8f9fa;">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 2rem;">Get Started in Minutes</h2>
+            
+            <div style="background: white; border-radius: 1rem; padding: 2rem; max-width: 800px; margin: 0 auto;">
+                <h3 style="margin-top: 0;">Installation</h3>
+                
+                <div style="background: #1a1a1a; color: #fff; padding: 1.5rem; border-radius: 0.5rem; margin: 1rem 0;">
+                    <pre style="margin: 0; overflow-x: auto;">
+<code style="color: #fff;"># Using npm
+npm install cgod-css
+
+# Using yarn
+yarn add cgod-css
+
+# Using CDN
+&lt;link rel="stylesheet" href="https://cdn.cgod.dev/cgod.min.css"&gt;</code>
+                    </pre>
+                </div>
+                
+                <h3>Basic Template</h3>
+                <div style="background: #f8f9fa; padding: 1.5rem; border-radius: 0.5rem; margin: 1rem 0;">
+                    <pre>
+<code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Cgod CSS&lt;/title&gt;
+    &lt;link rel="stylesheet" href="https://cdn.cgod.dev/cgod.min.css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class="container"&gt;
+        &lt;h1 class="text-primary"&gt;Hello, Cgod!&lt;/h1&gt;
+        &lt;button class="btn btn-primary"&gt;Get Started&lt;/button&gt;
+    &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code>
+                    </pre>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <div class="container">
+            <p style="font-size: 1.5rem; font-weight: 600; margin-bottom: 1rem;">Cgod CSS Framework</p>
+            <p style="opacity: 0.8; margin-bottom: 2rem;">A modern CSS framework for building responsive websites faster.</p>
+            
+            <div style="display: flex; justify-content: center; gap: 2rem; margin-bottom: 2rem;">
+                <a href="#" style="color: white; text-decoration: none;">
+                    <i class="fab fa-github" style="font-size: 1.5rem;"></i>
+                </a>
+                <a href="#" style="color: white; text-decoration: none;">
+                    <i class="fab fa-twitter" style="font-size: 1.5rem;"></i>
+                </a>
+                <a href="#" style="color: white; text-decoration: none;">
+                    <i class="fab fa-discord" style="font-size: 1.5rem;"></i>
+                </a>
+            </div>
+            
+            <p style="opacity: 0.6; font-size: 0.875rem;">© 2023 Cgod CSS Framework. MIT License.</p>
+        </div>
+    </footer>
+    
+    <script>
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

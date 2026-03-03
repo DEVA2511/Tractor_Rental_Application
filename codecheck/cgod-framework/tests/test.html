@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cgod CSS Test</title>
+    <link rel="stylesheet" href="../dist/cgod.css">
+    <!-- Development -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/cgod-css@latest/dist/cgod.css">
+
+<!-- Production -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/cgod-css@latest/dist/cgod.min.css">
+    <style>
+        .test-container {
+            padding: 2rem;
+        }
+    </style>
+</head>
+<body class="test-container">
+    <!-- Container Test -->
+    <div class="container">
+        <h1>Cgod CSS Test Page</h1>
+    </div>
+    
+    <!-- Button Test -->
+    <div class="mt-4">
+        <button class="btn btn-primary">Primary Button</button>
+        <button class="btn btn-secondary ml-2">Secondary Button</button>
+        <button class="btn btn-outline-primary ml-2">Outline Button</button>
+    </div>
+    
+    <!-- Grid Test -->
+    <div class="grid grid-cols-3 gap-4 mt-4">
+        <div class="p-4 bg-gray-100">Grid Item 1</div>
+        <div class="p-4 bg-gray-100">Grid Item 2</div>
+        <div class="p-4 bg-gray-100">Grid Item 3</div>
+    </div>
+    
+    <!-- Responsive Test -->
+    <div class="block md:hidden mt-4 p-4 bg-blue-100">
+        Visible on mobile only
+    </div>
+    <div class="hidden md:block mt-4 p-4 bg-green-100">
+        Visible on desktop only
+    </div>
+    
+    <!-- Utility Classes Test -->
+    <div class="flex justify-between items-center mt-4 p-4 border rounded">
+        <div class="text-lg font-bold text-primary">Flex Item 1</div>
+        <div class="text-gray-600">Flex Item 2</div>
+    </div>
+    
+    <!-- Form Test -->
+    <form class="mt-4 max-w-md">
+        <div class="mb-3">
+            <label class="form-label">Email address</label>
+            <input type="email" class="form-input" placeholder="Enter email">
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Password</label>
+            <input type="password" class="form-input" placeholder="Password">
+        </div>
+        <button type="submit" class="btn btn-primary">Submit</button>
+    </form>
+    
+    <!-- Card Test -->
+    <div class="card mt-4 max-w-sm">
+        <div class="card-header">
+            <h3 class="card-title">Card Title</h3>
+        </div>
+        <div class="card-body">
+            <p>This is a test card with some sample content to test card styling.</p>
+        </div>
+        <div class="card-footer">
+            <button class="btn btn-sm btn-primary">Action</button>
+        </div>
+    </div>
+</body>
+</html>

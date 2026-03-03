@@ -1,0 +1,9 @@
+{
+  "name": "cgod-cdn-deploy",
+  "version": "1.0.0",
+  "description": "CDN deployment scripts for Cgod CSS",
+  "scripts": {
+    "deploy": "node deploy.js"
+  },
+  "dependencies": {}
+}

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buttons - Cgod CSS Components</title>
+    
+    <!-- Same head content -->
+</head>
+<body>
+    <!-- Navigation -->
+    
+    <div class="doc-layout">
+        <!-- Sidebar -->
+        
+        <main class="doc-content">
+            <div class="doc-header">
+                <div class="container">
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb">
+                            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                            <li class="breadcrumb-item"><a href="#">Components</a></li>
+                            <li class="breadcrumb-item active">Buttons</li>
+                        </ol>
+                    </nav>
+                    <h1 class="doc-title">Buttons</h1>
+                    <p class="doc-description">
+                        Use Cgod CSS's custom button styles for actions in forms, dialogs, and more.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="doc-body">
+                <div class="container">
+                    <!-- Examples -->
+                    <section class="doc-section">
+                        <h2 class="section-title">Examples</h2>
+                        <p class="section-description">
+                            Cgod CSS includes several predefined button styles, each serving its own semantic purpose.
+                        </p>
+                        
+                        <div class="component-demo">
+                            <div class="demo-preview">
+                                <button type="button" class="btn btn-primary">Primary</button>
+                                <button type="button" class="btn btn-secondary">Secondary</button>
+                                <button type="button" class="btn btn-success">Success</button>
+                                <button type="button" class="btn btn-danger">Danger</button>
+                                <button type="button" class="btn btn-warning">Warning</button>
+                                <button type="button" class="btn btn-info">Info</button>
+                                <button type="button" class="btn btn-light">Light</button>
+                                <button type="button" class="btn btn-dark">Dark</button>
+                            </div>
+                            
+                            <div class="demo-code">
+                                <div class="code-block">
+                                    <div class="code-header">
+                                        <span>HTML</span>
+                                        <button class="copy-button">
+                                            <i class="far fa-copy"></i> Copy
+                                        </button>
+                                    </div>
+<pre><code class="language-html">&lt;button type="button" class="btn btn-primary"&gt;Primary&lt;/button&gt;
+&lt;button type="button" class="btn btn-secondary"&gt;Secondary&lt;/button&gt;
+&lt;button type="button" class="btn btn-success"&gt;Success&lt;/button&gt;
+&lt;button type="button" class="btn btn-danger"&gt;Danger&lt;/button&gt;
+&lt;button type="button" class="btn btn-warning"&gt;Warning&lt;/button&gt;
+&lt;button type="button" class="btn btn-info"&gt;Info&lt;/button&gt;
+&lt;button type="button" class="btn btn-light"&gt;Light&lt;/button&gt;
+&lt;button type="button" class="btn btn-dark"&gt;Dark&lt;/button&gt;</code></pre>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    
+                    <!-- Button Tags -->
+                    <section class="doc-section">
+                        <h2 class="section-title">Button Tags</h2>
+                        <p class="section-description">
+                            The <code>.btn</code> classes are designed to be used with the <code>&lt;button&gt;</code> element.
+                            However, you can also use these classes on <code>&lt;a&gt;</code> or <code>&lt;input&gt;</code> elements.
+                        </p>
+                        
+                        <div class="component-demo">
+                            <div class="demo-preview">
+                                <a class="btn btn-primary" href="#" role="button">Link</a>
+                                <button class="btn btn-primary" type="submit">Button</button>
+                                <input class="btn btn-primary" type="button" value="Input">
+                                <input class="btn btn-primary" type="submit" value="Submit">
+                                <input class="btn btn-primary" type="reset" value="Reset">
+                            </div>
+                            
+                            <div class="demo-code">
+                                <div class="code-block">
+                                    <div class="code-header">
+                                        <span>HTML</span>
+                                        <button class="copy-button">
+                                            <i class="far fa-copy"></i> Copy
+                                        </button>
+                                    </div>
+<pre><code class="language-html">&lt;a class="btn btn-primary" href="#" role="button"&gt;Link&lt;/a&gt;
+&lt;button class="btn btn-primary" type="submit"&gt;Button&lt;/button&gt;
+&lt;input class="btn btn-primary" type="button" value="Input"&gt;
+&lt;input class="btn btn-primary" type="submit" value="Submit"&gt;
+&lt;input class="btn btn-primary" type="reset" value="Reset"&gt;</code></pre>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    
+                    <!-- Outline Buttons -->
+                    <section class="doc-section">
+                        <h2 class="section-title">Outline Buttons</h2>
+                        <p class="section-description">
+                            In need of a button, but not the hefty background colors they bring? Replace the default modifier classes with the <code>.btn-outline-*</code> ones.
+                        </p>
+                        
+                        <div class="component-demo">
+                            <div class="demo-preview">
+                                <button type="button" class="btn btn-outline-primary">Primary</button>
+                                <button type="button" class="btn btn-outline-secondary">Secondary</button>
+                                <button type="button" class="btn btn-outline-success">Success</button>
+                                <button type="button" class="btn btn-outline-danger">Danger</button>
+                                <button type="button" class="btn btn-outline-warning">Warning</button>
+                                <button type="button" class="btn btn-outline-info">Info</button>
+                                <button type="button" class="btn btn-outline-light">Light</button>
+                                <button type="button" class="btn btn-outline-dark">Dark</button>
+                            </div>
+                            
+                            <div class="demo-code">
+                                <div class="code-block">
+                                    <div class="code-header">
+                                        <span>HTML</span>
+                                        <button class="copy-button">
+                                            <i class="far fa-copy"></i> Copy
+                                        </button>
+                                    </div>
+<pre><code class="language-html">&lt;button type="button" class="btn btn-outline-primary"&gt;Primary&lt;/button&gt;
+&lt;button type="button" class="btn btn-outline-secondary"&gt;Secondary&lt;/button&gt;
+&lt;button type="button" class="btn btn-outline-success"&gt;Success&lt;/button&gt;
+&lt;button type="button" class="btn btn-outline-danger"&gt;Danger&lt;/button&gt;
+&lt;button type="button" class="btn btn-outline-warning"&gt;Warning&lt;/button&gt;
+&lt;button type="button" class="btn btn-outline-info"&gt;Info&lt;/button&gt;
+&lt;button type="button" class="btn btn-outline-light"&gt;Light&lt;/button&gt;
+&lt;button type="button" class="btn btn-outline-dark"&gt;Dark&lt;/button&gt;</code></pre>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    
+                    <!-- Sizes -->
+                    <section class="doc-section">
+                        <h2 class="section-title">Sizes</h2>
+                        <p class="section-description">
+                            Fancy larger or smaller buttons? Add <code>.btn-lg</code> or <code>.btn-sm</code> for additional sizes.
+                        </p>
+                        
+                        <div class="component-demo">
+                            <div class="demo-preview">
+                                <button type="button" class="btn btn-primary btn-lg">Large button</button>
+                                <button type="button" class="btn btn-secondary btn-lg">Large button</button>
+                                <br class="demo-break">
+                                <button type="button" class="btn btn-primary btn-sm">Small button</button>
+                                <button type="button" class="btn btn-secondary btn-sm">Small button</button>
+                            </div>
+                            
+                            <div class="demo-code">
+                                <div class="code-block">
+                                    <div class="code-header">
+                                        <span>HTML</span>
+                                        <button class="copy-button">
+                                            <i class="far fa-copy"></i> Copy
+                                        </button>
+                                    </div>
+<pre><code class="language-html">&lt;button type="button" class="btn btn-primary btn-lg"&gt;Large button&lt;/button&gt;
+&lt;button type="button" class="btn btn-secondary btn-lg"&gt;Large button&lt;/button&gt;
+
+&lt;button type="button" class="btn btn-primary btn-sm"&gt;Small button&lt;/button&gt;
+&lt;button type="button" class="btn btn-secondary btn-sm"&gt;Small button&lt;/button&gt;</code></pre>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    
+                    <!-- Disabled State -->
+                    <section class="doc-section">
+                        <h2 class="section-title">Disabled State</h2>
+                        <p class="section-description">
+                            Make buttons look inactive by adding the <code>disabled</code> boolean attribute to any <code>&lt;button&gt;</code> element.
+                        </p>
+                        
+                        <div class="component-demo">
+                            <div class="demo-preview">
+                                <button type="button" class="btn btn-primary" disabled>Primary button</button>
+                                <button type="button" class="btn btn-secondary" disabled>Button</button>
+                                <button type="button" class="btn btn-outline-primary" disabled>Primary button</button>
+                                <button type="button" class="btn btn-outline-secondary" disabled>Button</button>
+                            </div>
+                            
+                            <div class="demo-code">
+                                <div class="code-block">
+                                    <div class="code-header">
+                                        <span>HTML</span>
+                                        <button class="copy-button">
+                                            <i class="far fa-copy"></i> Copy
+                                        </button>
+                                    </div>
+<pre><code class="language-html">&lt;button type="button" class="btn btn-primary" disabled&gt;
+  Primary button
+&lt;/button&gt;
+&lt;button type="button" class="btn btn-secondary" disabled&gt;
+  Button
+&lt;/button&gt;
+&lt;button type="button" class="btn btn-outline-primary" disabled&gt;
+  Primary button
+&lt;/button&gt;
+&lt;button type="button" class="btn btn-outline-secondary" disabled&gt;
+  Button
+&lt;/button&gt;</code></pre>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    
+                    <!-- Block Buttons -->
+                    <section class="doc-section">
+                        <h2 class="section-title">Block Buttons</h2>
+                        <p class="section-description">
+                            Create responsive stacks of full-width "block buttons" like those in Bootstrap 4 with a mix of our display and gap utilities.
+                        </p>
+                        
+                        <div class="component-demo">
+                            <div class="demo-preview">
+                                <div class="d-grid gap-2">
+                                    <button class="btn btn-primary" type="button">Button</button>
+                                    <button class="btn btn-primary" type="button">Button</button>
+                                </div>
+                            </div>
+                            
+                            <div class="demo-code">
+                                <div class="code-block">
+                                    <div class="code-header">
+                                        <span>HTML</span>
+                                        <button class="copy-button">
+                                            <i class="far fa-copy"></i> Copy
+                                        </button>
+                                    </div>
+<pre><code class="language-html">&lt;div class="d-grid gap-2"&gt;
+  &lt;button class="btn btn-primary" type="button"&gt;Button&lt;/button&gt;
+  &lt;button class="btn btn-primary" type="button"&gt;Button&lt;/button&gt;
+&lt;/div&gt;</code></pre>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <!-- Footer -->
+</body>
+</html>

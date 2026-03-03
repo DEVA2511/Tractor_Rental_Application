@@ -1,0 +1,50 @@
+{
+  "name": "cgod-css",
+  "version": "1.0.0",
+  "description": "A modern utility-first CSS framework for rapid UI development",
+  "main": "dist/cgod.css",
+  "style": "dist/cgod.css",
+  "sass": "src/cgod.scss",
+  "files": [
+    "dist",
+    "src",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "clean": "rimraf dist",
+    "build:sass": "sass src/cgod.scss dist/cgod.css --style expanded --no-source-map",
+    "build:autoprefixer": "postcss dist/cgod.css -o dist/cgod.css",
+    "build:minify": "csso dist/cgod.css -o dist/cgod.min.css --comments none",
+    "build": "npm run clean && npm run build:sass && npm run build:autoprefixer && npm run build:minify",
+    "dev": "sass src/cgod.scss dist/cgod.css --style expanded --watch",
+    "test": "echo \"No tests yet\" && exit 0",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "css",
+    "framework",
+    "utility-first",
+    "responsive",
+    "frontend",
+    "ui",
+    "design-system"
+  ],
+  "author": "Cgod Team <hello@cgodcss.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "sass": "^1.69.0",
+    "postcss": "^8.4.31",
+    "postcss-cli": "^11.0.0",
+    "autoprefixer": "^10.4.16",
+    "csso-cli": "^4.0.1",
+    "rimraf": "^5.0.5"
+  },
+  "browserslist": [
+    "> 0.5%",
+    "last 2 versions",
+    "Firefox ESR",
+    "not dead",
+    "not IE 11"
+  ]
+}

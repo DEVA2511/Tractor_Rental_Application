@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "name": "cgod-css",
+  "public": true,
+  "builds": [
+    {
+      "src": "documentation-site/**",
+      "use": "@vercel/static"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/documentation-site/$1"
+    }
+  ]
+}
